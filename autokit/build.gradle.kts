@@ -5,7 +5,9 @@ plugins {
 
 android {
     namespace = "io.github.halilozel1903.autokit"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 2 }
+    }
 
     defaultConfig {
         // The Car App Library needs 23+.
